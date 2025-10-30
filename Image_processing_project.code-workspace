@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "Image_processing_project",
+			"path": "."
+		},
+		{
+			"name": "images",
+			"path": "../archive/archive/images"
+		}
+	],
+	"settings": {}
+}
